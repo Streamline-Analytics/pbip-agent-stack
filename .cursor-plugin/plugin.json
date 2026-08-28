@@ -1,0 +1,15 @@
+{
+  "name": "pbip-agent-stack",
+  "displayName": "PBIP agent stack",
+  "version": "0.1.0",
+  "description": "Paid-for Power BI PBIP / Microsoft Fabric / Amazon Athena agent skills for Cursor — editing, validate, ship, style, model diet, ping-pong review.",
+  "author": {
+    "name": "Luke D'Anastasi"
+  },
+  "homepage": "https://github.com/lukemdanastasi/pbip-agent-stack",
+  "repository": "https://github.com/lukemdanastasi/pbip-agent-stack",
+  "license": "MIT",
+  "keywords": ["pbip", "fabric", "athena", "power-bi", "tmdl"],
+  "skills": "./skills/",
+  "agents": "./agents/"
+}

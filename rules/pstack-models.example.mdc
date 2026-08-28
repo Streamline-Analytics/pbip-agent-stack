@@ -1,0 +1,31 @@
+---
+description: Example pstack per-role model choices. Copy to your user rules or project rules, then run /setup-pstack to overwrite with whatever you actually have.
+alwaysApply: false
+---
+# pstack model configuration (example)
+
+One line per role. Delete a line to fall back to the skill default.
+`inherit-parent` or `auto` as a value: the role runs on the parent chat model.
+
+These are public Cursor slugs only — adjust after `/setup-pstack`.
+
+```
+feature, refactoring: composer-2.5-fast, cursor-grok-4.5-high-fast
+bug-fix: composer-2.5-fast, cursor-grok-4.5-high-fast
+perf-issue: composer-2.5-fast, cursor-grok-4.5-high-fast
+hillclimb: composer-2.5-fast, cursor-grok-4.5-high-fast
+judgment and prose: cursor-grok-4.5-high-fast, cursor-grok-4.6-high
+hardest tasks: cursor-grok-4.6-high
+how explorer: composer-2.5-fast, cursor-grok-4.5-high-fast
+how explainer: cursor-grok-4.5-high-fast, cursor-grok-4.6-high
+how critics: composer-2.5-fast, cursor-grok-4.5-high-fast
+why investigators: composer-2.5-fast, cursor-grok-4.5-high-fast
+why synthesizer: cursor-grok-4.5-high-fast, cursor-grok-4.6-high
+reflect tooling: composer-2.5-fast
+reflect judgment, divergent, synthesizer: cursor-grok-4.5-high-fast, cursor-grok-4.6-high
+arena runners: composer-2.5-fast, cursor-grok-4.5-high-fast
+arena cross-judge pool: composer-2.5-fast, cursor-grok-4.5-high-fast
+swarm workers: composer-2.5-fast, cursor-grok-4.5-high-fast
+architect runners: composer-2.5-fast, cursor-grok-4.5-high-fast, cursor-grok-4.6-high
+interrogate reviewers: composer-2.5-fast, cursor-grok-4.5-high-fast
+```

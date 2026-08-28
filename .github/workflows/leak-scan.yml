@@ -1,0 +1,15 @@
+name: leak-scan
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  leak-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leak scan
+        run: bash scripts/leak-scan.sh
+      - name: validate_pbip.py selftest
+        run: python3 skills/pbir-validate/scripts/validate_pbip.py --selftest

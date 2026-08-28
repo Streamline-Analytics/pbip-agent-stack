@@ -1,0 +1,9 @@
+.env*
+*.pem
+.pbi/
+cache.abf
+tmp/
+.DS_Store
+*.pyc
+__pycache__/
+.claude/.pbip-verifier-pass
