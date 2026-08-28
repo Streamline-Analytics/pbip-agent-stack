@@ -12,7 +12,7 @@ Clone this repo (or add it as a Cursor plugin from the published GitHub URL once
 
 ```bash
 # after publish
-# /add-plugin lukemdanastasi/pbip-agent-stack
+# /add-plugin Streamline-Analytics/pbip-agent-stack
 ```
 
 Until then, point Cursor at this folder as a local plugin / skill root, or copy `skills/` and `agents/` into your project’s `.cursor/` / `.claude/` layout.
